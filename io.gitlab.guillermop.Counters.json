@@ -26,8 +26,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/guillermop/Counters.git",
-                    "tag": "v1.5.1",
-                    "commit": "4a30a8e2806f3af6d76954b3607c816e849f5684",
+                    "tag": "v1.6.0",
+                    "commit": "55461dfbe302a72605c511fd5035ab98b75df7b2",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
